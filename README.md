@@ -23,7 +23,7 @@ Building production-grade AI pipelines, enrichment systems, and intelligent auto
 ## About Me
 
 - 🎓 B.Tech CSE (AI & Data Science) @ [PCET's Pimpri Chinchwad University](https://pcu.edu.in/) — University & Branch Topper, CGPA 9.4
-- 🏢 AI Developer Intern — building AI-powered data pipelines for investment banking & M&A deal origination
+- 🏢 AI Developer Intern — built AI-powered data pipelines for investment banking & M&A deal origination
 - 🔭 Currently working on: agentic workflows, LLM extraction pipelines, and async web crawling at scale
 - 💡 Interested in: scalable backend systems, multi-agent orchestration, and turning unstructured data into structured intelligence
 
@@ -97,7 +97,7 @@ Building production-grade AI pipelines, enrichment systems, and intelligent auto
 
 ## Work Experience
 
-- 🏢 **AI Developer Intern** — RCK Analytics Pvt Ltd *(Mar 2026 – Present)*
+- 🏢 **AI Developer Intern** — RCK Analytics Pvt Ltd *(Mar 2026 – Oct 2026)*
 - 🎓 **Winter Intern** — IIT Ropar, NPTEL *(Jan 2026 – Mar 2026)*
 
 ---
